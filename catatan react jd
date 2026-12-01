@@ -57,6 +57,7 @@
 	Namun, bagaimana cara mengetahui angka 1 tersebut?
 	Kita membutuhkan useParams().
 	9. useParams() adalah hook dari react router yang digunakan untuk mengambil parameter dari URL. Atau bisa juga mengambil atau mengakses nilai parameter  dinamis dari URL saat ini di dalam komponen React.
+	10. 
 	
  -->
 
