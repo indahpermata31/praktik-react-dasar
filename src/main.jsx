@@ -9,8 +9,13 @@ import Errorpage from './Pages/404.jsx';
 import ProductsPage from './Pages/products.jsx';
 import ProfilePage from './Pages/profile.jsx';
 import DetailProductPage from './Pages/detailProduct.jsx';
+import Posts from './Pages/posts.jsx';
 
 const router = createBrowserRouter([  // create browser sebagai pembungkus dari routes dan route, tanpa BrowserRouter(pembungkus), react router tidak bisa menjalankan sistem routing dengan benar. Karena Routes(sebagai wadah) dan Route membutuhkan konteks routing yang disediakan oleh BrowserRouter.
+  {
+    path: '/posts', 
+    element: <Posts />
+  },
   {
     path: '/', 
     element: <div>Hello World</div>,

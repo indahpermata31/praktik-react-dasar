@@ -112,4 +112,9 @@ bedanya eksplisit dan implisit?
 Perbedaan Eksplsit dan Implisit -> eksplisit berarti kamu menulis instruksi atau konversi secara langsung dan jelas, sedangkan implisit berarti mesin JavaScript melakukannya secara otomatis di balik layar.
 	 -->
 
+CATATAN FETCH CRUD API
+1. Kenapa menggunakan key?
+
+Karena React membutuhkan identitas unik untuk setiap elemen dalam daftar agar perubahan data dapat dikelola dengan baik.
+
 
