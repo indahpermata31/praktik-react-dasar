@@ -18,8 +18,8 @@ export const updatePost = (id, data) => {
 };
 
 // PATCH: memperbarui sebagian data postingan
-export const patchPost = (id, data) => {
-    return api.patch(`/posts/${id}`,data);
+export const patchPost = (id, data) => { // id = menentukan postingan yang ingin diubah, data = berisi bagian data yang ingin diperbarui
+    return api.patch(`/posts/${id}`,data); // api.patch() = mengirim request menggunakan HTTP PATCH
 };
 
 // DELETE: menghapus postingan
